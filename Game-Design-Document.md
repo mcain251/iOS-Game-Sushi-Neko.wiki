@@ -60,7 +60,6 @@ The player taps on the left side of the screen to hit the sushi from the left si
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
 _planning your game_
