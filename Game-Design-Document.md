@@ -1,8 +1,3 @@
-Knock down each piece of the sushi tower to gain points. Avoid the chopsticks by tapping on the opposite side of the tower. Make sure to keep a good pace or the timer at the top will run out and you will lose.
-
-#### Gameplay Mechanics
-For each piece of sushi you knock off the tower, you get a point. If you lose, your score is recorded. Replay to try and get a higher score.
-
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
